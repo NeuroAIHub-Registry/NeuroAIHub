@@ -1,7 +1,7 @@
 # NeuroAIHub
 
 Find public **neuroradiology datasets** by chatting with the NeuroAI Chat Agent — the same agent that powers the
-[NeuroAIHub website](https://neuroai.streamlit.app) — over a curated database of 368 datasets in seven categories
+[NeuroAIHub website](https://neuroai.streamlit.app) — over a curated database of 386 datasets in seven categories
 (Neurodegenerative/Inflammatory Diseases, Neoplasm, Cerebrovascular Diseases, Psychiatric Diseases, Spine,
 Neurodevelopmental Diseases, Other).
 

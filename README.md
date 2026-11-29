@@ -16,7 +16,7 @@
 </p>
 
 **NeuroAIHub** makes **neuroradiology dataset discovery** easier, smarter, and always up to date. At its core is a
-**curated, continuously updated database of 368 public neuroradiology datasets** in seven categories, described by
+**curated, continuously updated database of 386 public neuroradiology datasets** in seven categories, described by
 22 metadata fields and reviewed and expanded by the NeuroAIHub team and community. Explore it on the
 **website** — browse, filter, compare and plot — or **chat with the NeuroAI agent**, which understands natural-language
 questions and answers them from the database. Whether you're a **clinician**, **scientist**, or **AI developer**,
