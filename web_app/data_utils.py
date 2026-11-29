@@ -19,7 +19,7 @@ from neuroaihub.data import (  # noqa: E402  (re-exported for the rest of the ap
 # on GitHub. This is the copy to edit; package/sync_data.py copies it into the package before a release.
 DB_DIR = Path(__file__).resolve().parent / "assets" / "datasets"
 # Shown on the website; update together with the database files.
-DATABASE_UPDATED = "October 2026"
+DATABASE_UPDATED = "November 2026"
 
 
 def _stamp(paths):
