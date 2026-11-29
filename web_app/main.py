@@ -1,4 +1,5 @@
 import base64
+import importlib
 import json
 import time
 from pathlib import Path
@@ -8,6 +9,23 @@ matplotlib.use("Agg")  # server: render charts to images only
 import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
+
+
+def _reload_if_changed(name):
+    """Re-import a helper module of this app when its file changed since it was loaded.
+
+    Streamlit Cloud re-runs main.py after a push but can keep the previously imported helper modules in memory, so
+    e.g. a new DATABASE_UPDATED in data_utils.py would not show until the app is rebooted.
+    """
+    module = importlib.import_module(name)
+    mtime = Path(module.__file__).stat().st_mtime_ns
+    if getattr(module, "_loaded_mtime", None) != mtime:   # also true once per server start (one extra import)
+        module = importlib.reload(module)
+        module._loaded_mtime = mtime
+
+
+for _name in ("data_utils", "ui_utils", "usage_log"):
+    _reload_if_changed(_name)
 
 from data_utils import load_data, site_records, COLUMNS, DATABASE_UPDATED, refresh_package  # also puts ../package on the path
 refresh_package()  # pick up updated agent/data code after a push (Streamlit only reloads files inside web_app/)
